@@ -1,6 +1,6 @@
 # Visão do produto
 
-HabitPulse é um aplicativo para acompanhamento de hábitos focado em consistência, lembretes inteligentes e integração com smartwatch.
+RitmoraX é um aplicativo para acompanhamento de hábitos focado em consistência, lembretes inteligentes e integração com smartwatch.
 
 ## Problema
 

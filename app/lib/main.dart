@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const HabitPulseApp());
+  runApp(const RitmoraXApp());
 }
 
-class HabitPulseApp extends StatelessWidget {
-  const HabitPulseApp({super.key});
+class RitmoraXApp extends StatelessWidget {
+  const RitmoraXApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +16,7 @@ class HabitPulseApp extends StatelessWidget {
 
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'HabitPulse',
+      title: 'RitmoraX',
       theme: ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
@@ -52,13 +52,13 @@ class HabitPulseApp extends StatelessWidget {
           ),
         ),
       ),
-      home: const HabitPulseHomePage(),
+      home: const RitmoraXHomePage(),
     );
   }
 }
 
-class HabitPulseHomePage extends StatelessWidget {
-  const HabitPulseHomePage({super.key});
+class RitmoraXHomePage extends StatelessWidget {
+  const RitmoraXHomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -108,7 +108,7 @@ class HabitPulseHomePage extends StatelessWidget {
                   eyebrow: 'FUNCIONALIDADES',
                   title: 'O que o produto entrega.',
                   subtitle:
-                      'HabitPulse foi desenhado para ser útil no dia a dia, com foco em lembretes discretos e acompanhamento claro.',
+                      'RitmoraX foi desenhado para ser útil no dia a dia, com foco em lembretes discretos e acompanhamento claro.',
                 ),
               ),
             ),
@@ -263,7 +263,7 @@ class _HeroCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'HabitPulse',
+                        'RitmoraX',
                         style: textTheme.titleLarge?.copyWith(
                           color: Colors.white,
                           fontWeight: FontWeight.w800,

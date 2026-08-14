@@ -1,10 +1,10 @@
-# HabitPulse
+# RitmoraX
 
 Aplicativo de rastreamento de hábitos com notificações inteligentes, métricas de consistência e integração com smartwatch.
 
 ## Proposta
 
-O HabitPulse ajuda o usuário a manter consistência na rotina com lembretes discretos, progresso visual e sincronização entre dispositivos.
+O RitmoraX ajuda o usuário a manter consistência na rotina com lembretes discretos, progresso visual e sincronização entre dispositivos.
 
 ## Diferenciais
 
